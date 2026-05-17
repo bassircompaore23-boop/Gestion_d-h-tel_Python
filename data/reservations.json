@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "client_name": "Moi",
+        "room_number": 12,
+        "arrival_date": "2026-05-22",
+        "departure_date": "2026-05-30",
+        "price_per_night": 100.0,
+        "client_email": "",
+        "advance_paid": 0.0
+    },
+    {
+        "id": 3,
+        "client_name": "Anita Compaore",
+        "room_number": 15,
+        "arrival_date": "2026-05-22",
+        "departure_date": "2026-05-27",
+        "price_per_night": 100.0,
+        "client_email": "",
+        "advance_paid": 0.0
+    },
+    {
+        "id": 5,
+        "client_name": "Mohamad",
+        "room_number": 19,
+        "arrival_date": "2026-05-29",
+        "departure_date": "2026-05-30",
+        "price_per_night": 300.0,
+        "client_email": "mohamadcompaore23@gmail.com",
+        "advance_paid": 45.0
+    },
+    {
+        "id": 6,
+        "client_name": "Anita",
+        "room_number": 19,
+        "arrival_date": "2026-05-14",
+        "departure_date": "2026-05-15",
+        "price_per_night": 100.0,
+        "client_email": "",
+        "advance_paid": 0.0
+    },
+    {
+        "id": 7,
+        "client_name": "Martial",
+        "room_number": 19,
+        "arrival_date": "2026-05-19",
+        "departure_date": "2026-05-28",
+        "price_per_night": 100.0,
+        "client_email": "",
+        "advance_paid": 0.0
+    },
+    {
+        "id": 8,
+        "client_name": "Anita",
+        "room_number": 13,
+        "arrival_date": "2026-05-15",
+        "departure_date": "2026-05-24",
+        "price_per_night": 100.0,
+        "client_email": "",
+        "advance_paid": 0.0
+    }
+]
